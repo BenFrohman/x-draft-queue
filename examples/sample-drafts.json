@@ -1,0 +1,26 @@
+{
+  "drafts": [
+    {
+      "id": "p07-ci-cache",
+      "kind": "post",
+      "topic_id": "ci-pipelines",
+      "main_text": "Caching the Lean 4 build in CI cut one pipeline from 14 min to 6 min with the same unit tests.\n\nCache the toolchain and .lake, key the cache on lean-toolchain and lake-manifest.json, and keep the test step unchanged so a cache hit can never hide a failure."
+    },
+    {
+      "id": "p07-playbook-carousel",
+      "kind": "carousel",
+      "topic_id": "grok-bot-playbooks",
+      "name": "GBS Playbook 07 - X Draft Queue",
+      "main_text": "Daily X drafts, written by the bot, posted only by you.\n\nGBS Playbook 07: X Draft Queue. It ranks public posts on your topics, lints each draft for voice, private-message invites and the 280-character limit, and hands passing drafts to the approval pop-up.\n\nMIT repo in the reply.",
+      "reply_text": "MIT repo: https://github.com/BenFrohman/x-draft-queue\nApproval pop-up: https://github.com/BenFrohman/x-carousel-publisher",
+      "ready_at": "2026-12-23T15:00:00Z"
+    },
+    {
+      "id": "p07-reply-usage",
+      "kind": "reply",
+      "source_id": "900000000000000003",
+      "source_handle": "usage_watcher",
+      "main_text": "@usage_watcher Gate what reaches context: trim build logs, lockfiles and base64 blobs before the model reads them. One monitored inbox does not need full logs on every check."
+    }
+  ]
+}

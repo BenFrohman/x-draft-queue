@@ -1,0 +1,93 @@
+{
+  "posts": [
+    {
+      "id": "900000000000000001",
+      "author": "builder_ana",
+      "created_at": "2026-12-21T15:10:00Z",
+      "text": "Set up a Grok Bot routine that drafts my release notes from CI runs. Works, but I still read every draft before posting.",
+      "public_metrics": {
+        "like_count": 42,
+        "retweet_count": 5,
+        "reply_count": 9
+      }
+    },
+    {
+      "id": "900000000000000002",
+      "author": "ci_person",
+      "created_at": "2026-12-22T01:30:00Z",
+      "text": "Our GitHub Actions CI pipeline went from 14 min to 6 min after caching the Lean 4 build. Unit tests unchanged.",
+      "public_metrics": {
+        "like_count": 18,
+        "retweet_count": 2,
+        "reply_count": 3
+      }
+    },
+    {
+      "id": "900000000000000003",
+      "author": "usage_watcher",
+      "created_at": "2026-12-20T18:00:00Z",
+      "text": "Asked my agent to watch one inbox and it hit the usage limit in 3 days. Any token budget tips?",
+      "public_metrics": {
+        "like_count": 31,
+        "retweet_count": 1,
+        "reply_count": 12
+      }
+    },
+    {
+      "id": "900000000000000004",
+      "author": "proof_fan",
+      "created_at": "2026-12-21T09:00:00Z",
+      "text": "Lean 4 formal proof of a small lemma, checked by mathlib CI. Reproducible from a fresh clone.",
+      "public_metrics": {
+        "like_count": 12,
+        "reply_count": 1
+      }
+    },
+    {
+      "id": "900000000000000005",
+      "author": "repost_account",
+      "created_at": "2026-12-21T16:00:00Z",
+      "text": "RT @builder_ana: Set up a Grok Bot routine that drafts my release notes",
+      "is_retweet": true
+    },
+    {
+      "id": "900000000000000006",
+      "author": "promo_bot",
+      "created_at": "2026-12-21T17:00:00Z",
+      "text": "GIVEAWAY! Free tokens for Grok Bot users. Follow and repost to enter, DM me to claim."
+    },
+    {
+      "id": "900000000000000007",
+      "author": "Frohmanian",
+      "created_at": "2026-12-21T18:00:00Z",
+      "text": "GBS Playbook 01: Token-Budget Autopilot. MIT repo in the reply."
+    },
+    {
+      "id": "900000000000000001",
+      "author": "builder_ana",
+      "created_at": "2026-12-21T15:10:00Z",
+      "text": "Set up a Grok Bot routine that drafts my release notes from CI runs. Works, but I still read every draft before posting."
+    },
+    {
+      "id": "900000000000000008",
+      "author": "old_news",
+      "created_at": "2026-12-01T12:00:00Z",
+      "text": "Open source CI pipelines are great for reproducible builds."
+    },
+    {
+      "id": "900000000000000009",
+      "author": "garden_daily",
+      "created_at": "2026-12-22T02:00:00Z",
+      "text": "Tomatoes did well this year. Next season: more basil."
+    },
+    {
+      "id": "900000000000000010",
+      "author": "oss_dev",
+      "created_at": "2026-12-22T03:00:00Z",
+      "text": "Published an open-source, reproducible test suite for our CLI. Every command has a fixture.",
+      "public_metrics": {
+        "like_count": 7
+      }
+    }
+  ]
+}

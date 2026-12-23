@@ -1,0 +1,27 @@
+{
+  "drafts": [
+    {
+      "id": "p07-bad-dm-invite",
+      "kind": "post",
+      "topic_id": "open-source-engineering",
+      "main_text": "Open-source test suites are a game-changer. DM me for the repo link!"
+    },
+    {
+      "id": "p07-bad-link-in-main",
+      "kind": "post",
+      "topic_id": "open-source-engineering",
+      "main_text": "New test suite for our CLI: https://github.com/example/cli-tests. 12 fixtures, all green."
+    },
+    {
+      "id": "p07-bad-too-long",
+      "kind": "post",
+      "topic_id": "ci-pipelines",
+      "main_text": "CI notes. Every workflow step is pinned and every test runs on Python 3.9 and 3.12. Every workflow step is pinned and every test runs on Python 3.9 and 3.12. Every workflow step is pinned and every test runs on Python 3.9 and 3.12. Every workflow step is pinned and every test runs on Python 3.9 and 3.12. "
+    },
+    {
+      "id": "p07-bad-reply-source-missing",
+      "kind": "reply",
+      "main_text": "@someone A reply draft with no source post id or URL."
+    }
+  ]
+}

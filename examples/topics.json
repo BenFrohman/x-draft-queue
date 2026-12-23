@@ -1,0 +1,65 @@
+{
+  "topics": [
+    {
+      "id": "grok-bot-playbooks",
+      "label": "Grok Bot playbooks",
+      "keywords": [
+        "grok bot",
+        "grokbot",
+        "playbook"
+      ],
+      "weight": 3
+    },
+    {
+      "id": "ci-pipelines",
+      "label": "CI pipelines and testing workflows",
+      "keywords": [
+        "github actions",
+        "ci pipeline",
+        "ci/cd",
+        "unit tests",
+        "test suite"
+      ],
+      "weight": 2
+    },
+    {
+      "id": "open-source-engineering",
+      "label": "Open-source engineering",
+      "keywords": [
+        "open source",
+        "open-source",
+        "mit repo",
+        "reproducible"
+      ],
+      "weight": 2
+    },
+    {
+      "id": "lean4-proofs",
+      "label": "Lean 4 formal proofs",
+      "keywords": [
+        "lean 4",
+        "lean4",
+        "formal proof",
+        "mathlib"
+      ],
+      "weight": 2
+    },
+    {
+      "id": "usage-limits",
+      "label": "Agent usage and token budgets",
+      "keywords": [
+        "usage limit",
+        "token budget",
+        "ran out of usage",
+        "rate limit"
+      ],
+      "weight": 2
+    }
+  ],
+  "exclude_handles": [
+    "Frohmanian"
+  ],
+  "max_age_days": 7,
+  "min_score": 1.0,
+  "top_n": 10
+}
