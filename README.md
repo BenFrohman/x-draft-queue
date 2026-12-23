@@ -90,7 +90,7 @@ $ python3 scripts/x_draft_queue.py lint examples/sample-drafts-rejected.json --v
 2. Add each manifest to the x-carousel-publisher approval queue:
 
    ```bash
-   git clone -b feat/phone-approval-queue https://github.com/BenFrohman/x-carousel-publisher
+   git clone https://github.com/BenFrohman/x-carousel-publisher
    for f in drops/*.json; do
      python3 x-carousel-publisher/scripts/x_queue.py --queue my-queue --add "$f"
    done
