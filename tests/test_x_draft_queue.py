@@ -96,7 +96,7 @@ class LengthTests(unittest.TestCase):
         path = os.path.join(xdrop, "scripts", "x_drop.py")
         if not os.path.isfile(path):
             # Reference implementation not checked out: compare with known x_drop.py counts instead.
-            for text, want in [("plain", 5), ("link https://example.com/a?b=1 end", 32), ("∈ ℝ 👾 x", 8)]:
+            for text, want in [("plain", 5), ("link https://example.com/a?b=1 end", 32), ("∈ ℝ 👾 x", 10)]:
                 self.assertEqual(xdq.x_length(text), want, text)
             return
         s = importlib.util.spec_from_file_location("x_drop_ref", path)
