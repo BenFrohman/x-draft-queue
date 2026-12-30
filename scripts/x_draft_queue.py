@@ -473,7 +473,7 @@ def lint_text(text, voice, part, allow_links):
         errors.append("%s is %d/%d X-weighted characters" % (part, n, voice["max_weighted_chars"]))
     links = find_links(text)
     if links and not allow_links:
-        errors.append("%s has outbound link(s): %s (move links to the first reply)" % (part, ", ".join(links)))
+        errors.append("%s has outbound link(s): %s (remove the link; use the plain repo name)" % (part, ", ".join(links)))
     tags = find_hashtags(text)
     if len(tags) > voice["max_hashtags"]:
         errors.append("%s has %d hashtags (max %d)" % (part, len(tags), voice["max_hashtags"]))
@@ -585,8 +585,8 @@ def lint_drafts(drafts, voice, state=None, base_dir=".", candidates=None, now=No
         warnings += w
         info_reply = None
         has_reply = bool(d["reply_text"].strip() or d["reply_images"])
-        if kind == "carousel" and not has_reply:
-            errors.append("carousel draft needs reply_text or reply_images (the link goes in the first reply)")
+        if kind == "carousel" and not has_reply and not d["main_images"]:
+            errors.append("carousel draft needs main_images (or an optional first reply)")
         if kind != "carousel" and has_reply:
             warnings.append("%s draft has a first reply; exported as main + reply" % kind)
         if has_reply:
