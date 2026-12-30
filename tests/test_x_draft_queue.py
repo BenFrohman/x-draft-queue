@@ -403,7 +403,11 @@ class LintTests(TempCase):
         code, data, _ = self.lint([{"id": "a", "main_text": "CI ran 3 tests.", "ready_at": "tomorrow"}])
         self.assertIn("ready_at is not a valid", self.errors(data))
         code, data, _ = self.lint([{"id": "a", "kind": "carousel", "main_text": "CI ran 3 tests."}])
-        self.assertIn("carousel draft needs reply_text", self.errors(data))
+        self.assertIn("carousel draft needs main_images", self.errors(data))
+        tiny_png(self.p("carousel.png"))
+        code, data, _ = self.lint([{"id": "a", "kind": "carousel", "main_text": "CI ran 3 tests.",
+                                    "main_images": ["carousel.png"]}])
+        self.assertEqual(code, 0, data)
         code, data, _ = self.lint([{"id": "a", "main_text": "CI ran 3 tests.", "ready_at": "2026-12-23T15:00:00Z"}])
         self.assertEqual(code, 0)
 
